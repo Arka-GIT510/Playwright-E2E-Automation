@@ -1,0 +1,25 @@
+{
+  "name": "playwright-e2e-automation",
+  "version": "1.0.0",
+  "description": "This is for setting up a robust Playwright framework for testing practice.",
+  "main": "index.js",
+  "scripts": {
+    "test:headed" : "npx playwright test tests/example.spec.ts --config playwright.config.ts --project=Mobile-Chrome --headed",
+    "test:headless" : "npx playwright test tests/ --config playwright.config.ts --project=Mobile-Chrome"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Arka-GIT510/Playwright-E2E-Automation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Arka-GIT510/Playwright-E2E-Automation/issues"
+  },
+  "homepage": "https://github.com/Arka-GIT510/Playwright-E2E-Automation#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.3.0"
+  }
+}
